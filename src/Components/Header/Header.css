@@ -1,0 +1,7 @@
+nav a{
+    margin: 15px;
+}
+nav a.active{
+    color: white;
+
+}

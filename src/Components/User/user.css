@@ -1,0 +1,14 @@
+.user-style{
+    border: 2px solid rgb(11, 225, 126);
+    border-radius: 15px;
+    padding: 10px;
+    margin: 20px;
+}
+.button{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px;
+}
+.user-name{
+    display: inline;
+}
